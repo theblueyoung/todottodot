@@ -14,6 +14,12 @@
 python3 -m http.server 8000
 ```
 
+파일 하나짜리 실행판은 `dist/todottodot.html` 이에요 (더블클릭으로 열기). 코드를 고친 뒤에는 다시 만들어 주세요:
+
+```bash
+python3 tools/build_standalone.py
+```
+
 `나` 탭의 **데모: 레벨 미리보기** 슬라이더로 Lv1~10 장면 변화를 바로 볼 수 있어요.
 
 ## 구조
